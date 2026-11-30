@@ -36,7 +36,7 @@
 | Projeto | Categoria | Descrição | Links |
 | :--- | :--- | :--- | :--- |
 | 🤖 **J.A.R.V.I.S.** | **Full-Stack & IA** | Assistente virtual interativo com Node.js/Express, inferência ultrarrápida via Groq API (`gpt-oss-120b`) com fallback automático para OpenRouter e interação por voz (Web Speech API). | [Repositório](https://github.com/AliceSilva2012/agente-ia) |
-| 💻 **Conversa com Terminal:** | Aplicação full-stack com Node.js, Express e POO, evoluída de uma CLI para uma interface web interativa, com API REST, validação de dados e CI automatizada via GitHub Actions. | [Repositório](https://github.com/AliceSilva2012/teste_node-js) |
+| 💻 **Conversa com Terminal:** | **Full-stack & CI**| Aplicação full-stack com Node.js, Express e POO, evoluída de uma CLI para uma interface web interativa, com API REST, validação de dados e CI automatizada via GitHub Actions. | [Repositório](https://github.com/AliceSilva2012/teste_node-js) |
 | ☁️ **Previsão do Tempo** | **Front-End & IA** | Consulta de clima em tempo real consumindo OpenWeatherMap API e sugestões de vestuário com Groq AI. | [Navegador](https://alicesilva2012.github.io/previsao_tempo/) • [Repositório](https://github.com/AliceSilva2012/previsao_tempo) |
 | 🎵 **Spotify Web** | **Front-End & API** | Interface inspirada no Spotify que consome a iTunes Search API com prévia de áudio instantânea. | [Navegador](https://alicesilva2012.github.io/spotify/) • [Repositório](https://github.com/AliceSilva2012/spotify) |
 | 🎮 **Pokédex Web** | **Front-End & API** | Pokédex interativa consumindo dados em tempo real da PokéAPI com sprites animados. | [Navegador](https://alicesilva2012.github.io/pokedex/) • [Repositório](https://github.com/AliceSilva2012/pokedex) |
