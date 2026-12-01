@@ -4,7 +4,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F7DF1E&center=true&vCenter=true&width=435&lines=Estudante+Full-Stack;Desenvolvedora+JavaScript;Node.js+%26+Automa%C3%A7%C3%B5es" alt="Typing SVG" />
 </p>
 
-> Bem-vindo(a) ao meu GitHub! Tenho 14 anos e comecei no desenvolvimento web do zero em março de 2026. Aqui é o hub da minha evolução caminhando em foco ao desenvolvimento Full-Stack no ecossistema **JavaScript** e **Node.js**.
+> Bem-vindo(a) ao meu GitHub! Tenho 14 anos e comecei no desenvolvimento web do zero em março de 2026. O Github funciona como um Hub da minha evolução caminhando em foco ao desenvolvimento Full-Stack no ecossistema **JavaScript** e **Node.js**.
 >
 > Hoje crio aplicações completas unindo interfaces modernas, Back-end estruturado (Node.js/POO), integrações com IA e **automações de CI/CD** no **GitHub Actions**. Meus próximos passos incluem me aprofundar em **React**, bancos de dados (**MySQL/PostgreSQL**) e arquitetura de REST APIs!
 > 
