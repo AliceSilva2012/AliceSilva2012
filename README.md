@@ -57,10 +57,11 @@
 
 Sinta-se à vontade para explorar meus repositórios, mandar sugestões nos projetos ou acompanhar minha evolução por aqui!
 
-- 💻 **GitHub:** <a href="https://github.com/AliceSilva2012">
+<p align="center">
+  <a href="https://github.com/AliceSilva2012">
     <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-- 📁 **Portfólio:** <a href="https://alicesilva2012.github.io/portfolio/">
+  <a href="https://alicesilva2012.github.io/portfolio/">
     <img src="https://img.shields.io/badge/Portf%C3%B3lio-F7DF1E?style=for-the-badge&logo=google-chrome&logoColor=black" alt="Portfólio" />
   </a>
-- 💼 **LinkedIn:** *(Em breve)*
+</p>
