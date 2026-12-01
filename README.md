@@ -4,7 +4,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F7DF1E&center=true&vCenter=true&width=435&lines=Estudante+Full-Stack;Desenvolvedora+JavaScript;Node.js+%26+Automa%C3%A7%C3%B5es" alt="Typing SVG" />
 </p>
 
-> Bem-vindo(a) ao meu Github! Tenho 14 anos e comecei no desenvolvimento web do zero em março de 2026. O Github funciona como um Hub da minha evolução caminhando em foco ao desenvolvimento Full-Stack no ecossistema **JavaScript** e **Node.js**.
+> Bem-vindo(a) ao meu GitHub! Tenho 14 anos e comecei no desenvolvimento web do zero em março de 2026. O Github funciona como um Hub da minha evolução caminhando em foco ao desenvolvimento Full-Stack no ecossistema **JavaScript** e **Node.js**.
 >
 > Hoje crio aplicações completas unindo interfaces modernas, Back-end estruturado (Node.js/POO), integrações com IA e **automações de CI/CD** no **GitHub Actions**. Meus próximos passos incluem me aprofundar em **React**, bancos de dados (**MySQL/PostgreSQL**) e arquitetura de REST APIs!
 > 
@@ -36,7 +36,7 @@
 | Projeto | Categoria | Descrição | Links |
 | :--- | :--- | :--- | :--- |
 | 🤖 **J.A.R.V.I.S.** | **Full-Stack & IA** | Assistente virtual interativo com Node.js/Express, inferência ultrarrápida via Groq API (`gpt-oss-120b`) com fallback automático para OpenRouter e interação por voz (Web Speech API). | [Repositório](https://github.com/AliceSilva2012/agente-ia) |
-| 💻 **Conversa com Terminal** | **Full-S Stack & CI**| Aplicação full-stack com Node.js, Express e POO, evoluída de uma CLI para uma interface web interativa, com API REST, validação de dados e CI automatizada via GitHub Actions. | [Repositório](https://github.com/AliceSilva2012/teste_node-js) |
+| 💻 **Conversa com Terminal** | **Full-Stack & CI**| Aplicação full-stack com Node.js, Express e POO, evoluída de uma CLI para uma interface web interativa, com API REST, validação de dados e CI automatizada via GitHub Actions. | [Repositório](https://github.com/AliceSilva2012/teste_node-js) |
 | ☁️ **Previsão do Tempo** | **Front-End & IA** | Consulta de clima em tempo real consumindo OpenWeatherMap API e sugestões de vestuário com Groq AI. | [Navegador](https://alicesilva2012.github.io/previsao_tempo/) • [Repositório](https://github.com/AliceSilva2012/previsao_tempo) |
 | 🎵 **Spotify Web** | **Front-End & API** | Interface inspirada no Spotify que consome a iTunes Search API com prévia de áudio instantânea. | [Navegador](https://alicesilva2012.github.io/spotify/) • [Repositório](https://github.com/AliceSilva2012/spotify) |
 | 🎮 **Pokédex Web** | **Front-End & API** | Pokédex interativa consumindo dados em tempo real da PokéAPI com sprites animados. | [Navegador](https://alicesilva2012.github.io/pokedex/) • [Repositório](https://github.com/AliceSilva2012/pokedex) |
@@ -55,9 +55,12 @@
 
 <h2 align="center">📫 Bora trocar uma ideia?</h2>
 
-Sinta-se à vontade para explorar meus repositórios, mandar sugestões nos projetos ou acompanhar minha evolução por aqui!
+<p align="center">Sinta-se à vontade para explorar meus repositórios, mandar sugestões nos projetos ou acompanhar minha evolução por aqui!</p>
 
 <p align="center">
+   <a href="mailto:silvapereiraalice528@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
   <a href="https://github.com/AliceSilva2012">
     <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
