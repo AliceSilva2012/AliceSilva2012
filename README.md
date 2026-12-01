@@ -31,7 +31,7 @@
 
 <h2 align="center">🌎 Projetos em Destaque</h2>
 
-> Alguns dos meus projetos mais marcantes organizados por área:
+<p align="center">Alguns dos meus projetos mais marcantes organizados por área:</p>
 
 | Projeto | Categoria | Descrição | Links |
 | :--- | :--- | :--- | :--- |
