@@ -3,10 +3,6 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F7DF1E&center=true&vCenter=true&width=435&lines=Estudante+Full-Stack;Desenvolvedora+JavaScript;Node.js+%26+Automa%C3%A7%C3%B5es" alt="Typing SVG" />
-</p>
-
-<p align="center">
   <a href="https://alicesilva2012.github.io/portfolio/">
     <img src="https://img.shields.io/badge/🌐_ACESSAR_PORTFÓLIO-F7DF1E?style=for-the-badge&logoColor=black" alt="Portfólio" />
   </a>
@@ -18,6 +14,9 @@
 
 <h2 align="center"> 🚀 Sobre mim</h2>
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F7DF1E&center=true&vCenter=true&width=435&lines=Estudante+Full-Stack;Desenvolvedora+JavaScript;Node.js+%26+Automa%C3%A7%C3%B5es" alt="Typing SVG" />
+</p>
 <div align="center">
 <b>Bem-vindo(a) ao meu GitHub!</b> Tenho 14 anos e mergulhei no desenvolvimento web do zero em março de 2026. Este espaço funciona como um Hub da minha evolução com foco em desenvolvimento Full-Stack no ecossistema JavaScript e Node.js.<br>
 <br>Atualmente construo aplicações completas unindo interfaces modernas, Back-end estruturado (Node.js / POO), integrações com Inteligência Artificial e automações de CI/CD no GitHub Actions.<br>
