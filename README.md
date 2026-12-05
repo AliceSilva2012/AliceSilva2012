@@ -60,13 +60,6 @@ Atualmente construo aplicações completas unindo interfaces modernas, Back-end 
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=AliceSilva2012&layout=compact&theme=radical&title_color=F7DF1E" height="165" alt="Linguagens mais usadas" />
 </p>
 
-<!-- Onda de Rodapé -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141321,50:2b213a,100:F7DF1E&height=100&section=footer" width="100%" />
-</p>
-
----
-
 <h2 align="center">📫 Bora trocar uma ideia?</h2>
 
 <p align="center">Sinta-se à vontade para explorar meus repositórios, mandar sugestões nos projetos ou acompanhar minha evolução por aqui!</p>
@@ -80,7 +73,10 @@ Atualmente construo aplicações completas unindo interfaces modernas, Back-end 
   </a>
 </p>
 
----
+<!-- Onda de Rodapé -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141321,50:2b213a,100:F7DF1E&height=100&section=footer" width="100%" />
+</p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F7DF1E&center=true&vCenter=true&width=435&lines=Estudante+Full-Stack;Desenvolvedora+JavaScript;Node.js+%26+Automa%C3%A7%C3%B5es" alt="Typing SVG" />
