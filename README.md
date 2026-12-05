@@ -85,6 +85,8 @@
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=AliceSilva2012&layout=compact&theme=radical&title_color=F7DF1E" height="165" alt="Linguagens mais usadas" />
 </p>
 
+---
+
 <h2 align="center">📫 Bora trocar uma ideia?</h2>
 
 <p align="center">Sinta-se à vontade para explorar meus repositórios, mandar sugestões nos projetos ou acompanhar minha evolução por aqui!</p>
