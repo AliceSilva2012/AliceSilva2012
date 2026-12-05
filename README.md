@@ -52,66 +52,13 @@
 
 <h2 align="center">💻 Projetos mais recentes</h2>
 
-<table>
-<tr>
-<th align="center">🤖 J.A.R.V.I.S. (Assistente Virtual)</th>
-<th align="center">💻 Conversa com Terminal</th>
-</tr>
-<tr>
-<td align="center" width="50%">
-<img src="https://github.com/user-attachments/assets/7dcc590d-f51e-4db2-a130-f9959f61d296" width="100%" alt="Preview do J.A.R.V.I.S." />
-</td>
-<td align="center" width="50%">
-<img src="https://github.com/user-attachments/assets/43b22e91-b16f-4d29-990e-3bbbb7f18b94" width="100%" alt="Preview do Conversa com Terminal" />
-</td>
-</tr>
-<tr>
-<td valign="top">
-**Projeto Full-Stack.** Um assistente interativo com inferência ultrarrápida via **Groq API**, fallback automático e interação por voz.
-</td>
-<td valign="top">
-**Aplicação Full-Stack.** Evolução de uma CLI para interface web com **API REST**, POO e CI no GitHub Actions.
-</td>
-</tr>
-<tr>
-<td valign="top">
-**🧠 Conhecimentos aplicados:**
-<ul>
-<li>Integração com APIs de IA.</li>
-<li>Comunicação assíncrona.</li>
-<li>Tratamento de erros e fallback.</li>
-<li>Interação por voz.</li>
-</ul>
-</td>
-<td valign="top">
-**🧠 Conhecimentos aplicados:**
-<ul>
-<li>Desenvolvimento de APIs REST.</li>
-<li>Programação Orientada a Objetos (POO).</li>
-<li>Integração Front-End e Back-End.</li>
-<li>Automação de CI com GitHub Actions.</li>
-</ul>
-</td>
-</tr>
-<tr>
-<td align="center">
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/Groq_AI-F7DF1E?style=flat-square&logoColor=black" />
-</td>
-<td align="center">
-<img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" />
-<img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
-</td>
-</tr>
-<tr>
-<td align="center">
-<a href="https://github.com/AliceSilva2012/agente-ia"><strong>🔗 Acessar Repositório</strong></a>
-</td>
-<td align="center">
-<a href="https://github.com/AliceSilva2012/teste_node-js"><strong>🔗 Acessar Repositório</strong></a>
-</td>
-</tr>
-</table>
+| 🤖 J.A.R.V.I.S. (Assistente Virtual) | 💻 Conversa com Terminal |
+| :---: | :---: |
+| ![Preview J.A.R.V.I.S.](https://github.com/user-attachments/assets/7dcc590d-f51e-4db2-a130-f9959f61d296) | ![Preview Conversa com Terminal](https://github.com/user-attachments/assets/43b22e91-b16f-4d29-990e-3bbbb7f18b94) |
+| **Projeto Full-Stack.** Um assistente interativo com inferência ultrarrápida via **Groq API**, fallback automático e interação por voz. | **Aplicação Full-Stack.** Evolução de uma CLI para interface web com **API REST**, POO e CI no GitHub Actions. |
+| **🧠 Conhecimentos aplicados:**<br>• Integração com APIs de IA.<br>• Comunicação assíncrona.<br>• Tratamento de erros e fallback.<br>• Interação por voz. | **🧠 Conhecimentos aplicados:**<br>• Desenvolvimento de APIs REST.<br>• Programação Orientada a Objetos (POO).<br>• Integração Front-End e Back-End.<br>• Automação de CI com GitHub Actions. |
+| ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Groq](https://img.shields.io/badge/Groq_AI-F7DF1E?style=flat-square&logoColor=black) | ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![Actions](https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white) |
+| [**🔗 Acessar Repositório**](https://github.com/AliceSilva2012/agente-ia) | [**🔗 Acessar Repositório**](https://github.com/AliceSilva2012/teste_node-js) |
 <br/>
 
 <details>
