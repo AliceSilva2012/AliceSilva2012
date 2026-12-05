@@ -75,7 +75,7 @@
 ---
 
 <h2 align="center">💻 Tecnologias e Conhecimentos</h2>
-<p align="center">Como eu Uso todas essas tecnologias nos meus projetos:</p>
+<p align="center">Como eu uso todas essas tecnologias nos meus projetos?</p>
 
 | Tecnologia | Conhecimentos |
 | :--- | :--- |
