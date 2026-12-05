@@ -52,11 +52,11 @@
 
 ---
 
-### 🚀 Projetos em Destaque
+### 🚀 Projetos mais Recentes
 
 <div align="center">
   <a href="https://github.com/AliceSilva2012/agente-ia">
-    <img height="155em" src="https://github-stats-extended.vercel.app/api/pin/?username=AliceSilva2012&repo=agente-ia&theme=radical&border_color=F7DF1E" />
+    <img height="155em" src="https://github-stats-extended.vercel.app/api/pin/?username=AliceSilva2012&repo=agente-ia&theme=radical&border_color=#a9a9a9" />
   </a>
   <a href="https://github.com/AliceSilva2012/teste_node-js">
     <img height="155em" src="https://github-stats-extended.vercel.app/api/pin/?username=AliceSilva2012&repo=teste_node-js&theme=radical&border_color=F7DF1E" />
