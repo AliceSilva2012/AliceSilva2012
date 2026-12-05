@@ -54,7 +54,7 @@
 
 | 🤖 J.A.R.V.I.S. (Assistente Virtual) | 💻 Conversa com Terminal |
 | :--- | :--- |
-| Assistente interativo com inferência ultrarrápida via **Groq API**, fallback automático e interação por voz. | Aplicação evoluída de uma CLI para interface web com **API REST**, POO e CI no GitHub Actions. |
+| Projeto Full-Stack. Um assistente interativo com inferência ultrarrápida via **Groq API**, fallback automático e interação por voz. | Aplicação Full-stack evoluída de uma CLI para interface web com **API REST**, POO e CI no GitHub Actions. |
 | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![IA](https://img.shields.io/badge/Groq_AI-F7DF1E?style=flat-square&logoColor=black) | ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![Actions](https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white) |
 | [**🔗 Acessar Repositório**](https://github.com/AliceSilva2012/agente-ia) | [**🔗 Acessar Repositório**](https://github.com/AliceSilva2012/teste_node-js) |
 
