@@ -75,7 +75,7 @@
 ---
 
 <h2 align=center">Conhecimentos técnicos</h2>
-<p align="center">O que venho desenvolvendo na prática</p>
+<p align="center">O que venho desenvolvendo na prática:</p>
 
 - Integração entre Front-End e Back-End.
 - Consumo e desenvolvimento de APIs REST.
