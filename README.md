@@ -37,7 +37,7 @@ Hoje crio aplicações completas unindo interfaces modernas, Back-end estruturad
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=mysql" alt="Minhas Ferramentas" />
+    <img src="https://skillicons.dev/icons?i=html,css,javascript,nodejs,express,mysql" alt="Minhas Tecnologias" />
   </a>
 </p>
 
