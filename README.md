@@ -33,7 +33,6 @@ Hoje crio aplicações completas unindo interfaces modernas, Back-end estruturad
 </p>
 
 <h2 align="center">🚀 Meus próximos passos</h2>
-<p align="center>O que pretendo aprender e seguir estudando: </p>
 
 <p align="center">
   <a href="https://skillicons.dev">
