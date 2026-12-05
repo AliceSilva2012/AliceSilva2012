@@ -6,7 +6,7 @@
 </p>
 <div align="center">
 <b>Bem-vindo(a) ao meu GitHub!</b> Mergulhei no desenvolvimento web do zero em 2026. Este espaço funciona como um Hub da minha evolução; sou estudante de Desenvolvimento de Software e desenvolvedora Full-Stack em formação, com foco no ecossistema JavaScript e Node.js.<br>
-Tenho 14 anos e comecei minha jornada no desenvolvimento web em março de 2026 e, desde então, venho construindo projetos práticos para desenvolver minhas habilidades em Front-End, Back-End, integração de APIs, inteligência artificial e automações.<br>
+<br>Tenho 14 anos e comecei minha jornada no desenvolvimento web em março de 2026 e, desde então, venho construindo projetos práticos para desenvolver minhas habilidades em Front-End, Back-End, integração de APIs, inteligência artificial e automações.<br>
 <br><b>🎯 Foco atual:</b> aprofundando meus conhecimentos em React, bancos de dados relacionais (MySQL e PostgreSQL) e arquitetura de APIs REST.
 </div><br>
 
