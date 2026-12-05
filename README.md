@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141321,50:2b213a,100:F7DF1E&height=240&section=header&text=Olá,%20eu%20sou%20Alice%20Silva%20Pereira&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Estudante%20de%20Desenvolvimento%20de%20Software%20%7C%20JavaScript&descAlignY=58&descSize=18" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141321,50:2b213a,100:F7DF1E&height=240&section=header&text=Olá,%20eu%20sou%20Alice%20Silva%20Pereira&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Estudante%20de%20Desenvolvimento%20de%20Software%20%7C%20JavaScript%20Full-Stack&descAlignY=58&descSize=18" width="100%" />
 </p>
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F7DF1E&center=true&vCenter=true&width=435&lines=Estudante+Full-Stack;Desenvolvedora+JavaScript;Node.js+%26+Automa%C3%A7%C3%B5es" alt="Typing SVG" />
@@ -32,7 +32,7 @@
 </p>
 
 <h2 align="center">⚙️ Ferramentas e Código</h2>
-<p align="center">O que utilizo atualmente na edição, vercionamento e controle dos meus projetos:</p>
+<p align="center">O que utilizo atualmente na edição, versionamento e controle dos meus projetos:</p>
 
 <p align="center">
   <a href="https://skillicons.dev">
@@ -50,7 +50,7 @@
 
 ---
 
-<h2 align="center">🚀 Projetos mais Recentes</h2>
+<h2 align="center">🚀 Projetos mais recentes</h2>
 
 | 🤖 J.A.R.V.I.S. (Assistente Virtual) | 💻 Conversa com Terminal |
 | :--- | :--- |
@@ -71,6 +71,17 @@
 | 🎮 **Pokédex Web** | `Front-End & API` | Pokédex interativa consumindo dados em tempo real da PokéAPI com sprites animados. | [Demonstração](https://alicesilva2012.github.io/pokedex/) • [Repositório](https://github.com/AliceSilva2012/pokedex) |
 
 </details>
+<h2 align="center">💻 Tecnologias e Conhecimentos</h2>
+
+| Tecnologia | Conhecimentos |
+| :--- | :--- |
+| 🌐 **HTML5** | Estruturação semântica de páginas web. |
+| 🎨 **CSS3** | Estilização, layouts responsivos e Flexbox. |
+| ⚡ **JavaScript** | Lógica de programação, DOM, funções, programação assíncrona e consumo de APIs. |
+| 🟢 **Node.js** | Desenvolvimento Back-End e execução de JavaScript no servidor. |
+| 🚀 **Express.js** | Criação de servidores, rotas e APIs REST. |
+| 🔧 **Git & GitHub** | Versionamento, gerenciamento de repositórios e colaboração. |
+| ⚙️ **GitHub Actions** | Automação de workflows e integração contínua (CI). |
 
 ---
 
