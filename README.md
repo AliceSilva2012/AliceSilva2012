@@ -96,6 +96,9 @@
   <a href="https://alicesilva2012.github.io/portfolio/">
     <img src="https://img.shields.io/badge/Portf%C3%B3lio-F7DF1E?style=for-the-badge&logo=google-chrome&logoColor=black" alt="Portfólio" />
   </a>
+  <a href="mailto:seuemail@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
 </p>
 
 <p align="center">
