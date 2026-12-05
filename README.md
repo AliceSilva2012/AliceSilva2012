@@ -14,13 +14,15 @@
 
 <br/>
 
-### 👩‍💻 Sobre mim
+<h2 align="center"> 🚀 Sobre mim</h2>
 
+<div align="center">
 Bem-vindo(a) ao meu GitHub! Tenho 14 anos e mergulhei no desenvolvimento web do zero em **março de 2026**. Este espaço funciona como um Hub da minha evolução com foco em desenvolvimento **Full-Stack** no ecossistema JavaScript e Node.js.
 
 Atualmente construo aplicações completas unindo interfaces modernas, Back-end estruturado (**Node.js / POO**), integrações com **Inteligência Artificial** e automações de **CI/CD no GitHub Actions**. 
 
 🎯 **Foco atual:** Aprofundar em **React**, bancos de dados relacionais (**MySQL / PostgreSQL**) e arquitetura de **REST APIs**.
+</div>
 
 ---
 
