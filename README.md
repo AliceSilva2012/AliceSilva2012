@@ -5,8 +5,8 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F7DF1E&center=true&vCenter=true&width=435&lines=Estudante+Full-Stack;Desenvolvedora+JavaScript;Node.js+%26+Automa%C3%A7%C3%B5es" alt="Typing SVG" />
 </p>
 <div align="center">
-<b>Bem-vindo(a) ao meu GitHub!</b> Mergulhei no desenvolvimento web do zero em 2026. Este espaço funciona como um Hub da minha evolução; sou estudante de Desenvolvimento de Software e desenvolvedora Full-Stack em formação, com foco no ecossistema JavaScript e Node.js.<br>
-<br>Tenho 14 anos e comecei minha jornada no desenvolvimento web em março de 2026 e, desde então, venho construindo projetos práticos para desenvolver minhas habilidades em Front-End, Back-End, integração de APIs, inteligência artificial e automações.<br>
+<b>Bem-vindo(a) ao meu GitHub!</b> Sou estudante de Desenvolvimento de Software e desenvolvedora Full-Stack em formação, com foco no ecossistema JavaScript e Node.js.<br>
+<br>Tenho 14 anos e comecei minha jornada no desenvolvimento web em março de 2026 e utilizo este espaço para documentar minha evolução por meio de projetos práticos, explorando desde interfaces Front-End até aplicações Back-End, integração de APIs, inteligência artificial e automações.<br>
 <br><b>🎯 Foco atual:</b> aprofundando meus conhecimentos em React, bancos de dados relacionais (MySQL e PostgreSQL) e arquitetura de APIs REST.
 </div><br>
 
