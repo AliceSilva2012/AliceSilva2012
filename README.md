@@ -44,7 +44,7 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=mysql,postgresql" alt="próximos passos" />
+    <img src="https://skillicons.dev/icons?i=react,mysql,postgresql" alt="próximos passos" />
   </a>
 </p>
 
