@@ -6,7 +6,7 @@
 </p>
 <div align="center">
 <b>Bem-vindo(a) ao meu GitHub!</b> Tenho 14 anos e mergulhei no desenvolvimento web do zero em março de 2026. Este espaço funciona como um Hub da minha evolução com foco em desenvolvimento Full-Stack no ecossistema JavaScript e Node.js.<br>
-<br>Atualmente construo aplicações completas unindo interfaces modernas, Back-end estruturado (Node.js / POO), integrações com Inteligência Artificial e automações de CI/CD no GitHub Actions.<br>
+Atualmente desenvolvo projetos Full-Stack utilizando JavaScript e Node.js, explorando APIs REST, programação orientada a objetos, integração com inteligência artificial e automações com GitHub Actions.<br>
 <br><b>🎯 Foco atual:</b> Aprofundar em React, bancos de dados relacionais (MySQL / PostgreSQL) e arquitetura de REST APIs.
 </div><br>
 
@@ -74,7 +74,7 @@
 
 ---
 
-<h2 align="center">💻 Tecnologias e Conhecimentos</h2>
+<h2 align="center">💻 Conhecimentos técnicos</h2>
 <p align="center">Como eu uso todas essas tecnologias nos meus projetos?</p>
 
 | Tecnologia | Conhecimentos |
@@ -103,9 +103,6 @@
 <p align="center">Sinta-se à vontade para explorar meus repositórios, mandar sugestões nos projetos ou acompanhar minha evolução por aqui!</p>
 
 <p align="center">
-  <a href="mailto:silvapereiraalice528@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
   <a href="https://github.com/AliceSilva2012">
     <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
