@@ -16,8 +16,6 @@
   <a href="https://github.com/AliceSilva2012/portfolio">
     <img src="https://img.shields.io/badge/📂_CÓDIGO_DO_PORTFÓLIO-141321?style=for-the-badge&logo=github&logoColor=white" alt="Repositório Portfólio" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=AliceSilva2012&label=VISITAS&color=fe428e&style=for-the-badge" alt="Visitas no perfil" />
-</p>
 
 <br/>
 
