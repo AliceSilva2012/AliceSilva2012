@@ -18,7 +18,7 @@ Hoje crio aplicações completas unindo interfaces modernas, Back-end estruturad
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,javascript,nodejs,express,git,github,githubactions" alt="Minhas Tecnologias" />
+    <img src="https://skillicons.dev/icons?i=html,css,javascript,nodejs,express,git,github,githubactions,vscode" alt="Minhas Tecnologias" />
   </a>
 </p>
 
