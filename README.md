@@ -74,7 +74,7 @@
 
 ---
 
-### 📈 Estatísticas & Sequência
+<h2 align="center">📈 Estatísticas & Sequência</h2>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=AliceSilva2012&theme=radical&ring=F7DF1E&fire=F7DF1E&currStreakLabel=F7DF1E" height="165" alt="GitHub Streak" />
