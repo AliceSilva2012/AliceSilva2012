@@ -26,6 +26,34 @@ Atualmente construo aplicações completas unindo interfaces modernas, Back-end 
 
 ---
 
+<h2 align="center">💻 Tecnologias e Stacks</h2>
+<p align="center">O que aprendo e utilizo atualmente nos meus projetos:</p>
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=html,css,javascript,nodejs,express" alt="Minhas Tecnologias" />
+  </a>
+</p>
+
+<h2 align="center">⚙️ Ferramentas e Código</h2>
+<p align="center">O que utilizo atualmente na edição, vercionamento e controle dos meus projetos:</p>
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode" alt="Minhas Ferramentas" />
+  </a>
+</p>
+
+<h2 align="center">🚀 Meus próximos passos</h2>
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=mysql,postgresql" alt="próximos passos" />
+  </a>
+</p>
+
+---
+
 ### 🚀 Projetos em Destaque
 
 <div align="center">
@@ -93,34 +121,6 @@ Hoje crio aplicações completas unindo interfaces modernas, Back-end estruturad
 </p>
 
 🌐 [CLIQUE AQUI PARA VER MEU PORTFÓLIO!](https://alicesilva2012.github.io/portfolio/) ou dê uma olhada no [REPOSITÓRIO](https://github.com/AliceSilva2012/portfolio).
-
-<h2 align="center">💻 Tecnologias e Stacks</h2>
-<p align="center">O que aprendo e utilizo atualmente nos meus projetos:</p>
-
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,javascript,nodejs,express" alt="Minhas Tecnologias" />
-  </a>
-</p>
-
-<h2 align="center">⚙️ Ferramentas e Código</h2>
-<p align="center">O que utilizo atualmente na edição, vercionamento e controle dos meus projetos:</p>
-
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode" alt="Minhas Ferramentas" />
-  </a>
-</p>
-
-<h2 align="center">🚀 Meus próximos passos</h2>
-
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=mysql,postgresql" alt="próximos passos" />
-  </a>
-</p>
-
----
 
 <h2 align="center">📈 Estatísticas & Sequência</h2>
 
