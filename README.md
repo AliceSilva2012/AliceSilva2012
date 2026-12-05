@@ -15,7 +15,7 @@ Hoje crio aplicações completas unindo interfaces modernas, Back-end estruturad
 🌐 [CLIQUE AQUI PARA VER MEU PORTFÓLIO!](https://alicesilva2012.github.io/portfolio/) ou dê uma olhada no [REPOSITÓRIO](https://github.com/AliceSilva2012/portfolio).
 
 <h2 align="center">💻 Tecnologias e Stacks</h2>
-<p align="center">O que aprendo e utilizo atualmente nos meus projetos</p>
+<p align="center">O que aprendo e utilizo atualmente nos meus projetos:</p>
 
 <p align="center">
   <a href="https://skillicons.dev">
@@ -24,7 +24,7 @@ Hoje crio aplicações completas unindo interfaces modernas, Back-end estruturad
 </p>
 
 <h2 align="center">Ferramentas e Código</h2>
-<p align="center">O que utilizo atualmente na edição e vercionamento nos meus projetos</p>
+<p align="center">O que utilizo atualmente na edição e vercionamento nos meus projetos:</p>
 
 <p align="center">
   <a href="https://skillicons.dev">
