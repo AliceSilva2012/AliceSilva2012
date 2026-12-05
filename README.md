@@ -1,6 +1,6 @@
 <h1 align="center">Olá, eu sou a Alice! 👋🚀</h1>
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141321,50:2b213a,100:F7DF1E&height=200&section=header&text=Alice%20Silva%20Pereira&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Desenvolvedora%20Front-End%20%7C%20Node.js&descAlignY=58&descSize=20" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141321,50:2b213a,100:F7DF1E&height=200&section=header&text=Alice%20Silva%20Pereira&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Estudante%20de%20Desenvolvimento%20de%20Software%20%7C%20JavaScript&descAlignY=58&descSize=20" width="100%" />
 </p>
 
 
