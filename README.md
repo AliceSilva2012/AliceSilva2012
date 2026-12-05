@@ -68,9 +68,9 @@
 
 | Projeto | Categoria | Descrição | Links |
 | :--- | :--- | :--- | :--- |
-| ☁️ **Previsão do Tempo** | `Front-End & IA` | Consulta de clima em tempo real consumindo OpenWeatherMap API e sugestões de vestuário com Groq AI. | [Site](https://alicesilva2012.github.io/previsao_tempo/) • [Código](https://github.com/AliceSilva2012/previsao_tempo) |
-| 🎵 **Spotify Web** | `Front-End & API` | Interface inspirada no Spotify que consome a iTunes Search API com prévia de áudio instantânea. | [Site](https://alicesilva2012.github.io/spotify/) • [Código](https://github.com/AliceSilva2012/spotify) |
-| 🎮 **Pokédex Web** | `Front-End & API` | Pokédex interativa consumindo dados em tempo real da PokéAPI com sprites animados. | [Site](https://alicesilva2012.github.io/pokedex/) • [Código](https://github.com/AliceSilva2012/pokedex) |
+| ☁️ **Previsão do Tempo** | `Front-End & IA` | Consulta de clima em tempo real consumindo OpenWeatherMap API e sugestões de vestuário com Groq AI. | [Demonstração](https://alicesilva2012.github.io/previsao_tempo/) • [Repositório](https://github.com/AliceSilva2012/previsao_tempo) |
+| 🎵 **Spotify Web** | `Front-End & API` | Interface inspirada no Spotify que consome a iTunes Search API com prévia de áudio instantânea. | [Demonstração](https://alicesilva2012.github.io/spotify/) • [Repositório](https://github.com/AliceSilva2012/spotify) |
+| 🎮 **Pokédex Web** | `Front-End & API` | Pokédex interativa consumindo dados em tempo real da PokéAPI com sprites animados. | [Demonstração](https://alicesilva2012.github.io/pokedex/) • [Repositório](https://github.com/AliceSilva2012/pokedex) |
 
 </details>
 
