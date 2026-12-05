@@ -14,11 +14,19 @@ Hoje crio aplicações completas unindo interfaces modernas, Back-end estruturad
 
 🌐 [CLIQUE AQUI PARA VER MEU PORTFÓLIO!](https://alicesilva2012.github.io/portfolio/) ou dê uma olhada no [REPOSITÓRIO](https://github.com/AliceSilva2012/portfolio).
 
-<h2 align="center">💻 Tecnologias e Ferramentas</h2>
+<h2 align="center">💻 Tecnologias e Stacks</h2>
 
 <p align="center">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=html,css,javascript,nodejs,express,git,github,githubactions,vscode" alt="Minhas Tecnologias" />
+  </a>
+</p>
+
+<h2 align="center">Ferramentas e Código</h2>
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode" alt="Minhas Ferramentas" />
   </a>
 </p>
 
