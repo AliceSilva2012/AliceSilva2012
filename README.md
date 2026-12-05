@@ -1,4 +1,5 @@
-<!-- Banner de Topo (Capsule Render) -->
+<h1 align="center">Olá, eu sou a Alice! 👋🚀</h1>
+
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141321,50:2b213a,100:F7DF1E&height=180&section=header&text=Alice%20Silva&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Desenvolvedora%20Full-Stack%20%7C%20JavaScript%20%26%20Node.js&descAlignY=58&descSize=16" width="100%" />
 </p>
@@ -7,14 +8,12 @@
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=F7DF1E&center=true&vCenter=true&width=450&lines=Estudante+Full-Stack+🚀;Desenvolvedora+JavaScript+⚡;Node.js%2C+APIs+%26+Automa%C3%A7%C3%B5es+🤖" alt="Typing SVG" />
 </p>
-
-<!-- Badges de Acesso Rápido -->
 <p align="center">
   <a href="https://alicesilva2012.github.io/portfolio/">
     <img src="https://img.shields.io/badge/🌐_ACESSAR_PORTFÓLIO-F7DF1E?style=for-the-badge&logoColor=black" alt="Portfólio" />
   </a>
   <a href="https://github.com/AliceSilva2012/portfolio">
-    <img src="https://img.shields.io/badge/📂_CÓDIGO_DO_PORTFÓLIO-141321?style=for-the-badge&logo=github&logoColor=white" alt="Repositório Portfólio" />
+    <img src="https://img.shields.io/badge/📂_REPOSITÓRIO_DO_PORTFÓLIO-141321?style=for-the-badge&logo=github&logoColor=white" alt="Repositório Portfólio" />
   </a>
   <img src="https://komarev.com/ghpvc/?username=AliceSilva2012&label=VISITAS&color=fe428e&style=for-the-badge" alt="Visitas no perfil" />
 </p>
@@ -28,18 +27,6 @@ Bem-vindo(a) ao meu GitHub! Tenho 14 anos e mergulhei no desenvolvimento web do 
 Atualmente construo aplicações completas unindo interfaces modernas, Back-end estruturado (**Node.js / POO**), integrações com **Inteligência Artificial** e automações de **CI/CD no GitHub Actions**. 
 
 🎯 **Foco atual:** Aprofundar em **React**, bancos de dados relacionais (**MySQL / PostgreSQL**) e arquitetura de **REST APIs**.
-
----
-
-### 🛠️ Stack & Ferramentas
-
-<div align="center">
-  
-| **Em uso nos projetos** | **Ferramentas & DevOps** | **Próximos Passos** |
-| :---: | :---: | :---: |
-| <img src="https://skillicons.dev/icons?i=html,css,js,nodejs,express" /> | <img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode" /> | <img src="https://skillicons.dev/icons?i=react,mysql,postgresql" /> |
-
-</div>
 
 ---
 
@@ -57,7 +44,7 @@ Atualmente construo aplicações completas unindo interfaces modernas, Back-end 
 <br/>
 
 <details>
-  <summary><b>📂 Ver todos os projetos detalhados (Clique para expandir)</b></summary>
+  <summary><b>📂 Veja alguns dos meus projetos principais (CLIQUE PARA VER!)</b></summary>
   <br/>
 
 | Projeto | Categoria | Descrição | Links |
@@ -85,8 +72,6 @@ Atualmente construo aplicações completas unindo interfaces modernas, Back-end 
 </p>
 
 ---
-
-<h1 align="center">Olá, eu sou a Alice! 👋🚀</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F7DF1E&center=true&vCenter=true&width=435&lines=Estudante+Full-Stack;Desenvolvedora+JavaScript;Node.js+%26+Automa%C3%A7%C3%B5es" alt="Typing SVG" />
