@@ -67,6 +67,21 @@ Atualmente construo aplicações completas unindo interfaces modernas, Back-end 
 
 ---
 
+<h2 align="center">📫 Bora trocar uma ideia?</h2>
+
+<p align="center">Sinta-se à vontade para explorar meus repositórios, mandar sugestões nos projetos ou acompanhar minha evolução por aqui!</p>
+
+<p align="center">
+  <a href="https://github.com/AliceSilva2012">
+    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://alicesilva2012.github.io/portfolio/">
+    <img src="https://img.shields.io/badge/Portf%C3%B3lio-F7DF1E?style=for-the-badge&logo=google-chrome&logoColor=black" alt="Portfólio" />
+  </a>
+</p>
+
+---
+
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F7DF1E&center=true&vCenter=true&width=435&lines=Estudante+Full-Stack;Desenvolvedora+JavaScript;Node.js+%26+Automa%C3%A7%C3%B5es" alt="Typing SVG" />
 </p>
@@ -130,17 +145,3 @@ Hoje crio aplicações completas unindo interfaces modernas, Back-end estruturad
 | 🎵 **Spotify Web** | **Front-End & API** | Interface inspirada no Spotify que consome a iTunes Search API com prévia de áudio instantânea. | [Navegador](https://alicesilva2012.github.io/spotify/) • [Repositório](https://github.com/AliceSilva2012/spotify) |
 | 🎮 **Pokédex Web** | **Front-End & API** | Pokédex interativa consumindo dados em tempo real da PokéAPI com sprites animados. | [Navegador](https://alicesilva2012.github.io/pokedex/) • [Repositório](https://github.com/AliceSilva2012/pokedex) |
 
----
-
-<h2 align="center">📫 Bora trocar uma ideia?</h2>
-
-<p align="center">Sinta-se à vontade para explorar meus repositórios, mandar sugestões nos projetos ou acompanhar minha evolução por aqui!</p>
-
-<p align="center">
-  <a href="https://github.com/AliceSilva2012">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://alicesilva2012.github.io/portfolio/">
-    <img src="https://img.shields.io/badge/Portf%C3%B3lio-F7DF1E?style=for-the-badge&logo=google-chrome&logoColor=black" alt="Portfólio" />
-  </a>
-</p>
