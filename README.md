@@ -32,6 +32,15 @@ Hoje crio aplicações completas unindo interfaces modernas, Back-end estruturad
   </a>
 </p>
 
+<h2 align="center">🚀 Meus próximos passos</h2>
+<p align="center>O que pretendo aprender e seguir estudando:</p>
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=mysql, postgresql" alt="Minhas Ferramentas" />
+  </a>
+</p>
+
 ---
 
 <h2 align="center">📈 Estatísticas & Sequência</h2>
@@ -54,16 +63,6 @@ Hoje crio aplicações completas unindo interfaces modernas, Back-end estruturad
 | ☁️ **Previsão do Tempo** | **Front-End & IA** | Consulta de clima em tempo real consumindo OpenWeatherMap API e sugestões de vestuário com Groq AI. | [Navegador](https://alicesilva2012.github.io/previsao_tempo/) • [Repositório](https://github.com/AliceSilva2012/previsao_tempo) |
 | 🎵 **Spotify Web** | **Front-End & API** | Interface inspirada no Spotify que consome a iTunes Search API com prévia de áudio instantânea. | [Navegador](https://alicesilva2012.github.io/spotify/) • [Repositório](https://github.com/AliceSilva2012/spotify) |
 | 🎮 **Pokédex Web** | **Front-End & API** | Pokédex interativa consumindo dados em tempo real da PokéAPI com sprites animados. | [Navegador](https://alicesilva2012.github.io/pokedex/) • [Repositório](https://github.com/AliceSilva2012/pokedex) |
-
----
-
-<h2 align="center">🚀 Meus Próximos Passos</h2>
-
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=react,mysql,postgresql" alt="Próximos Passos" />
-  </a>
-</p>
 
 ---
 
