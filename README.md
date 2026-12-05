@@ -1,6 +1,6 @@
 <h1 align="center">Olá, eu sou a Alice! 👋🚀</h1>
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141321,50:2b213a,100:F7DF1E&height=200&section=header&text=Alice%20Silva%20Pereira&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Estudante%20de%20Desenvolvimento%20de%20Software%20%7C%20JavaScript&descAlignY=58&descSize=20" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141321,50:2b213a,100:F7DF1E&height=200&section=header&text=Olá,%20eu%20sou%20Alice%20Silva%20Pereira&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Estudante%20de%20Desenvolvimento%20de%20Software%20%7C%20JavaScript&descAlignY=58&descSize=20" width="100%" />
 </p>
 
 
@@ -15,10 +15,6 @@
   <a href="https://github.com/AliceSilva2012/portfolio">
     <img src="https://img.shields.io/badge/📂_REPOSITÓRIO_DO_PORTFÓLIO-141321?style=for-the-badge&logo=github&logoColor=white" alt="Repositório Portfólio" />
   </a>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141321,50:2b213a,100:F7DF1E&height=120&section=header" width="100%" />
-</p>
 
 <br/>
 
