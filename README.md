@@ -52,7 +52,7 @@
 
 <h2 align="center">💻 Projetos mais recentes</h2>
 
-| 🤖 J.A.R.V.I.S. (Assistente Virtual) | 💻 Conversa com Terminal |
+| 🤖 J.A.R.V.I.S. | 💻 Conversa com Terminal |
 | :---: | :---: |
 | **Projeto Full-Stack.** Assistente virtual interativo com integração à **Groq API**, fallback automático e recursos de interação por voz. | **Aplicação Full-Stack.** Evolução de uma CLI para interface web com **API REST**, POO e CI no GitHub Actions. |
 | **🧠 Conhecimentos aplicados:**<br>• Integração com APIs de IA.<br>• Comunicação assíncrona.<br>• Tratamento de erros e fallback.<br>• Interação por voz. | **🧠 Conhecimentos aplicados:**<br>• Desenvolvimento de APIs REST.<br>• Programação Orientada a Objetos (POO).<br>• Integração Front-End e Back-End.<br>• Automação de CI com GitHub Actions. |
