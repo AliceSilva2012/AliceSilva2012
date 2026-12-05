@@ -24,7 +24,7 @@ Hoje crio aplicações completas unindo interfaces modernas, Back-end estruturad
 </p>
 
 <h2 align="center">Ferramentas e Código</h2>
-<p align="center">O que utilizo atualmente na edição e vercionamento nos meus projetos:</p>
+<p align="center">O que utilizo atualmente na edição, vercionamento e controle dos meus projetos:</p>
 
 <p align="center">
   <a href="https://skillicons.dev">
