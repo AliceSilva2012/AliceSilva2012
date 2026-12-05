@@ -1,4 +1,8 @@
 <h1 align="center">Olá, eu sou a Alice! 👋🚀</h1>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141321,50:2b213a,100:F7DF1E&height=200&section=header&text=Alice%20Silva%20Pereira&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Desenvolvedora%20Front-End%20%7C%20Node.js&descAlignY=58&descSize=20" width="100%" />
+</p>
+
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F7DF1E&center=true&vCenter=true&width=435&lines=Estudante+Full-Stack;Desenvolvedora+JavaScript;Node.js+%26+Automa%C3%A7%C3%B5es" alt="Typing SVG" />
