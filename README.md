@@ -16,6 +16,10 @@
     <img src="https://img.shields.io/badge/📂_REPOSITÓRIO_DO_PORTFÓLIO-141321?style=for-the-badge&logo=github&logoColor=white" alt="Repositório Portfólio" />
   </a>
 
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141321,50:2b213a,100:F7DF1E&height=120&section=header" width="100%" />
+</p>
+
 <br/>
 
 <h2 align="center"> 🚀 Sobre mim</h2>
