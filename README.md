@@ -6,7 +6,7 @@
 <b>Bem-vindo(a) ao meu GitHub!</b> Tenho 14 anos e mergulhei no desenvolvimento web do zero em março de 2026. Este espaço funciona como um Hub da minha evolução com foco em desenvolvimento Full-Stack no ecossistema JavaScript e Node.js.<br>
 <br>Atualmente construo aplicações completas unindo interfaces modernas, Back-end estruturado (Node.js / POO), integrações com Inteligência Artificial e automações de CI/CD no GitHub Actions.<br>
 <br><b>🎯 Foco atual:</b> Aprofundar em React, bancos de dados relacionais (MySQL / PostgreSQL) e arquitetura de REST APIs.
-</div>
+</div><br>
 
 <p align="center">
   <a href="https://alicesilva2012.github.io/portfolio/">
