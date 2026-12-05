@@ -2,6 +2,12 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141321,50:2b213a,100:F7DF1E&height=240&section=header&text=Olá,%20eu%20sou%20Alice%20Silva%20Pereira&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Estudante%20de%20Desenvolvimento%20de%20Software%20%7C%20JavaScript&descAlignY=58&descSize=18" width="100%" />
 </p>
 
+<div align="center">
+<b>Bem-vindo(a) ao meu GitHub!</b> Tenho 14 anos e mergulhei no desenvolvimento web do zero em março de 2026. Este espaço funciona como um Hub da minha evolução com foco em desenvolvimento Full-Stack no ecossistema JavaScript e Node.js.<br>
+<br>Atualmente construo aplicações completas unindo interfaces modernas, Back-end estruturado (Node.js / POO), integrações com Inteligência Artificial e automações de CI/CD no GitHub Actions.<br>
+<br><b>🎯 Foco atual:</b> Aprofundar em React, bancos de dados relacionais (MySQL / PostgreSQL) e arquitetura de REST APIs.
+</div>
+
 <p align="center">
   <a href="https://alicesilva2012.github.io/portfolio/">
     <img src="https://img.shields.io/badge/🌐_ACESSAR_PORTFÓLIO-F7DF1E?style=for-the-badge&logoColor=black" alt="Portfólio" />
