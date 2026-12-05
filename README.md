@@ -71,6 +71,9 @@
 | 🎮 **Pokédex Web** | `Front-End & API` | Pokédex interativa consumindo dados em tempo real da PokéAPI com sprites animados. | [Demonstração](https://alicesilva2012.github.io/pokedex/) • [Repositório](https://github.com/AliceSilva2012/pokedex) |
 
 </details>
+
+---
+
 <h2 align="center">💻 Tecnologias e Conhecimentos</h2>
 
 | Tecnologia | Conhecimentos |
