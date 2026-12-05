@@ -88,14 +88,14 @@
 <p align="center">Sinta-se à vontade para explorar meus repositórios, mandar sugestões nos projetos ou acompanhar minha evolução por aqui!</p>
 
 <p align="center">
+  <a href="mailto:silvapereiraalice528@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
   <a href="https://github.com/AliceSilva2012">
     <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <a href="https://alicesilva2012.github.io/portfolio/">
     <img src="https://img.shields.io/badge/Portf%C3%B3lio-F7DF1E?style=for-the-badge&logo=google-chrome&logoColor=black" alt="Portfólio" />
-  </a>
-  <a href="mailto:silvapereiraalice528@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
 </p>
 
