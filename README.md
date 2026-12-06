@@ -41,6 +41,7 @@
 </p>
 
 <h2 align="center">🚀 Meus próximos passos</h2>
+<p align="center">O que pretendo aprender:</p>
 
 <p align="center">
   <a href="https://skillicons.dev">
