@@ -22,16 +22,9 @@ Sou estudante de Desenvolvimento de Software e desenvolvedora Full-Stack em form
 <br><b>🎯 Foco atual:</b> Aprendendo <b>Node.js</b> e <b>Express</b> e venho construindo diversos projetos explorando as tecnologias. 
 </div><br>
 
-alice@github:~$ whoami
-> Alice Silva Pereira | 14 anos | Full-Stack em formação
-
-alice@github:~$ cat foco_atual.txt
-> Ecossistema JavaScript, Node.js, Express, APIs de IA e automações com GitHub Actions.
-
-alice@github:~$ ./status.sh
-> [✔] Construindo projetos práticos desde março/2026
-> [⏳] Próximos passos: React, MySQL e PostgreSQL
-
+<p align="center">
+  <img src="https://demolab.com" alt="AliceOS Terminal" />
+</p>
 
 ---
 
