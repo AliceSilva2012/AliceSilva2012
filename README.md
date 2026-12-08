@@ -59,7 +59,6 @@ Sou estudante de Desenvolvimento de Software e desenvolvedora Full-Stack em form
   <img alt="github contribution grid snake animation" src="https://githubusercontent.com">
 </picture>
 
-
 ---
 
 <h2 align="center">💻 Projetos mais recentes</h2>
