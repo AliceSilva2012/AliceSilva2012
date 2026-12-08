@@ -13,6 +13,8 @@
   </a>
 
 <br/>
+<h2 align="center">🇧🇷Sobre mim</h2>
+
 <div align="center">
 <b>Bem-vindo(a) ao meu GitHub!</b> Sou estudante de Desenvolvimento de Software e desenvolvedora Full-Stack em formação, com foco no ecossistema JavaScript e Node.js.<br>
 <br>Tenho 14 anos e comecei minha jornada no desenvolvimento web em março de 2026 e utilizo este espaço para documentar minha evolução por meio de projetos práticos, explorando desde interfaces Front-End até aplicações Back-End, integração de APIs, inteligência artificial e automações.<br>
