@@ -13,7 +13,7 @@
   </a>
 
 <br/>
-<h2 align="center">🇧🇷Sobre mim</h2>
+<h2 align="center">🇧🇷 Sobre mim & Introdução</h2>
 
 <div align="center">
 <b>Bem-vindo(a) ao meu GitHub!</b> Sou estudante de Desenvolvimento de Software e desenvolvedora Full-Stack em formação, com foco no ecossistema JavaScript e Node.js.<br>
