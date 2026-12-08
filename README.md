@@ -8,6 +8,7 @@
   <a href="https://alicesilva2012.github.io/portfolio/">
     <img src="https://img.shields.io/badge/🌐_ACESSAR_PORTFÓLIO-F7DF1E?style=for-the-badge&logoColor=black" alt="Portfólio" />
   </a>
+</p>
   <a href="https://github.com/AliceSilva2012/portfolio">
     <img src="https://img.shields.io/badge/📂_REPOSITÓRIO_DO_PORTFÓLIO-141321?style=for-the-badge&logo=github&logoColor=white" alt="Repositório Portfólio" />
   </a>
@@ -18,8 +19,19 @@
 <div align="center">
 Sou estudante de Desenvolvimento de Software e desenvolvedora Full-Stack em formação, com foco no ecossistema JavaScript e Node.js.<br>
 <br>Tenho 14 anos e comecei minha jornada no desenvolvimento web em março de 2026 e utilizo este espaço para documentar minha evolução por meio de projetos práticos, explorando desde interfaces Front-End até aplicações Back-End, integração de APIs, inteligência artificial e automações.<br>
-<br><b>🎯 Foco atual:</b> Atualmente estou aprendendo <b>Node.js</b> e <b>Express</b> e venho construindo diversos projetos explorando as tecnologias. 
+<br><b>🎯 Foco atual:</b> Aprendendo <b>Node.js</b> e <b>Express</b> e venho construindo diversos projetos explorando as tecnologias. 
 </div><br>
+
+alice@github:~$ whoami
+> Alice Silva Pereira | 14 anos | Full-Stack em formação
+
+alice@github:~$ cat foco_atual.txt
+> Ecossistema JavaScript, Node.js, Express, APIs de IA e automações com GitHub Actions.
+
+alice@github:~$ ./status.sh
+> [✔] Construindo projetos práticos desde março/2026
+> [⏳] Próximos passos: React, MySQL e PostgreSQL
+
 
 ---
 
@@ -76,7 +88,7 @@ Sou estudante de Desenvolvimento de Software e desenvolvedora Full-Stack em form
 
 ---
 
-<h2 align="center">Conhecimentos técnicos</h2>
+<h2 align="center">O que sei resolver</h2>
 <p align="center">O que venho desenvolvendo na prática:</p>
 
 - Integração entre Front-End e Back-End.
