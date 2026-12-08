@@ -24,7 +24,8 @@ Sou estudante de Desenvolvimento de Software e desenvolvedora Full-Stack em form
 
 | 🔴 🟡 🟢 &nbsp;&nbsp; `alice@github: ~ (bash)` |
 | :--- |
-| ```bash<br>alice@github:~\$ whoami<br># Alice Silva Pereira | 14 anos | Full-Stack em formação<br><br>alice@github:~\$ cat foco_atual.txt<br># Ecossistema JS, Node.js, Express, APIs de IA e GitHub Actions<br><br>alice@github:~\$ ./status.sh<br># [✔] Projetos práticos desde março/2026<br># [⏳] Próximos passos: React, MySQL e PostgreSQL<br>``` |
+| ```bash<br>alice@github:~\$ whoami<br># Alice Silva Pereira | 14 anos | Full-Stack em formação<br><br>alice@github:~\$ cat foco_atual.txt<br># Ecossistema JS, Node.js, Express, APIs de IA e GitHub Actions<br><br>alice@github:~\$ ./status.sh<br># [✔] Projetos práticos desde março/2026<br># [⏳] Próximos passos: React, MySQL e PostgreSQL<br>
+  ``` |
 
 ---
 
