@@ -8,10 +8,10 @@
   <a href="https://alicesilva2012.github.io/portfolio/">
     <img src="https://img.shields.io/badge/🌐_ACESSAR_PORTFÓLIO-F7DF1E?style=for-the-badge&logoColor=black" alt="Portfólio" />
   </a>
-</p>
   <a href="https://github.com/AliceSilva2012/portfolio">
     <img src="https://img.shields.io/badge/📂_REPOSITÓRIO_DO_PORTFÓLIO-141321?style=for-the-badge&logo=github&logoColor=white" alt="Repositório Portfólio" />
   </a>
+</p>
 
 <br/>
 <h2 align="center">🇧🇷 Sobre mim & Introdução</h2>
