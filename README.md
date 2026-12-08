@@ -53,14 +53,6 @@ Sou estudante de Desenvolvimento de Software e desenvolvedora Full-Stack em form
 
 ---
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://githubusercontent.com">
-  <source media="(prefers-color-scheme: light)" srcset="https://githubusercontent.com">
-  <img alt="github contribution grid snake animation" src="https://githubusercontent.com">
-</picture>
-
----
-
 <h2 align="center">💻 Projetos mais recentes</h2>
 
 | 🤖 J.A.R.V.I.S. | 💻 Conversa com Terminal |
