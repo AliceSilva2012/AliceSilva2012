@@ -13,7 +13,6 @@
   </a>
 </p>
 
-<br/>
 <h2 align="center">🇧🇷 Sobre mim & Introdução</h2>
 
 <div align="center">
