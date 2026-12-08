@@ -18,7 +18,7 @@
 <div align="center">
 Sou estudante de Desenvolvimento de Software e desenvolvedora Full-Stack em formação, com foco no ecossistema JavaScript e Node.js.<br>
 <br>Tenho 14 anos e comecei minha jornada no desenvolvimento web em março de 2026 e utilizo este espaço para documentar minha evolução por meio de projetos práticos, explorando desde interfaces Front-End até aplicações Back-End, integração de APIs, inteligência artificial e automações.<br>
-<br><b>🎯 Foco atual:</b> aprofundando meus conhecimentos em React, bancos de dados relacionais (MySQL e PostgreSQL) e arquitetura de APIs REST.
+<br><b>🎯 Foco atual:</b> Atualmente estou aprendendo <b>Node.js</b> e <b>Express</b> e venho construindo diversos projetos explorando as tecnologias. 
 </div><br>
 
 ---
