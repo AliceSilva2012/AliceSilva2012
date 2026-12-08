@@ -11,6 +11,9 @@
   <a href="https://github.com/AliceSilva2012/portfolio">
     <img src="https://img.shields.io/badge/📂_REPOSITÓRIO_DO_PORTFÓLIO-141321?style=for-the-badge&logo=github&logoColor=white" alt="Repositório Portfólio" />
   </a>
+  <img src="https://shields.io" alt="Status" />
+  <img src="https://shields.io" alt="Foco" />
+  <img src="https://shields.io" alt="Idade" />
 </p>
 
 <br/>
@@ -62,40 +65,6 @@ Sou estudante de Desenvolvimento de Software e desenvolvedora Full-Stack em form
 | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Groq](https://img.shields.io/badge/Groq_AI-F7DF1E?style=flat-square&logoColor=black) | ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![Actions](https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white) |
 | [**🔗 Acessar Repositório**](https://github.com/AliceSilva2012/agente-ia) | [**🔗 Acessar Repositório**](https://github.com/AliceSilva2012/teste_node-js) |
 <br/>
-<h2 align="center">🚀 Projetos em Destaque</h2>
-
-<table align="center">
-  <tr>
-    <td align="center" width="50%">
-      <a href="https://github.com">
-        <img src="https://github.io" width="100%" alt="JARVIS" />
-      </a>
-      <br />
-      <b>🤖 J.A.R.V.I.S.</b>
-      <br />
-      <sub>Assistente virtual com voz e IA (Groq API + Node.js)</sub>
-      <br /><br />
-      <a href="https://github.com">
-        <img src="https://shields.io" />
-      </a>
-    </td>
-    <td align="center" width="50%">
-      <a href="https://github.com">
-        <img src="https://github.io" width="100%" alt="Conversa com Terminal" />
-      </a>
-      <br />
-      <b>💻 Conversa com Terminal</b>
-      <br />
-      <sub>Terminal web interativo com API REST e CI/CD</sub>
-      <br /><br />
-      <a href="https://github.com">
-        <img src="https://shields.io" />
-      </a>
-    </td>
-  </tr>
-</table>
-
-
 
 <details>
   <summary><b>📂 Veja alguns dos meus projetos principais (CLIQUE PARA VER!)</b></summary>
