@@ -24,7 +24,7 @@ Sou estudante de Desenvolvimento de Software e desenvolvedora Full-Stack em form
 ---
 
 <h2 align="center">💻 Tecnologias e Stacks</h2>
-<p align="center">O que aprendo e utilizo atualmente nos meus projetos:</p>
+<p align="center">O que estou aprendendo e utilizo atualmente nos meus projetos:</p>
 
 <p align="center">
   <a href="https://skillicons.dev">
