@@ -12,11 +12,6 @@
     <img src="https://img.shields.io/badge/📂_REPOSITÓRIO_DO_PORTFÓLIO-141321?style=for-the-badge&logo=github&logoColor=white" alt="Repositório Portfólio" />
   </a>
 </p>
-<p align="center">
-  <img src="[COLOQUE_HTTPS_AQUI]img.shields.io/badge/Status-Estudando_Full--Stack-F7DF1E?style=flat-square&labelColor=141321" alt="Status" />
-  <img src="[COLOQUE_HTTPS_AQUI]img.shields.io/badge/Foco-Node.js_%26_Express-339933?style=flat-square&logo=nodedotjs&logoColor=white&labelColor=141321" alt="Foco" />
-  <img src="[COLOQUE_HTTPS_AQUI]img.shields.io/badge/Desde-Março_2026-2b213a?style=flat-square&labelColor=141321" alt="Início" />
-</p>
 
 <br/>
 <h2 align="center">🇧🇷 Sobre mim & Introdução</h2>
