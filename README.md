@@ -77,17 +77,6 @@ Sou estudante de Desenvolvimento de Software e desenvolvedora Full-Stack em form
 
 ---
 
-<h2 align="center">O que sei resolver</h2>
-<p align="center">O que venho desenvolvendo na prática:</p>
-
-- Integração entre Front-End e Back-End.
-- Consumo e desenvolvimento de APIs REST.
-- Tratamento de erros e respostas HTTP.
-- Integração com serviços externos de IA.
-- Automação de processos com GitHub Actions.
-
----
-
 <h2 align="center">📈 Estatísticas & Sequência</h2>
 
 <p align="center">
