@@ -11,7 +11,7 @@
   </a>
 </p>
 
-<h2 align="center">🇧🇷 Sobre mim & Introdução</h2>
+<h2 align="center">🇧🇷 Sobre mim & O que tenho feito</h2>
 
 <div align="center">
 Sou estudante de Desenvolvimento de Software e desenvolvedora Full-Stack em formação, com foco no ecossistema JavaScript e Node.js.<br>
