@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141321,50:2b213a,100:F7DF1E&height=240&section=header&text=Olá,%20eu%20sou%20a%20Alice!&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Estudante%20de%20Desenvolvimento%20de%20Software%20%7C%20JavaScript%20Full-Stack&descAlignY=58&descSize=18" width="100%" />
-</p>
+<h1 align="center"> Olá, eu sou a Alice! 👋👋
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F7DF1E&center=true&vCenter=true&width=435&lines=Bem-vindo(a)+ao+meu+perfil!" alt="Typing SVG" />
 </p>
