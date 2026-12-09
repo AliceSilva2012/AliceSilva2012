@@ -26,16 +26,7 @@ Sou estudante de Desenvolvimento de Software e desenvolvedora Full-Stack em form
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,javascript,nodejs,express" alt="Minhas Tecnologias" />
-  </a>
-</p>
-
-<h2 align="center">⚙️ Ferramentas e Código</h2>
-<p align="center">O que utilizo atualmente na edição, versionamento e controle dos meus projetos:</p>
-
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode" alt="Minhas Ferramentas" />
+    <img src="https://skillicons.dev/icons?i=html,css,javascript,nodejs,express,git,github,githubactions,vscode" alt="Minhas Tecnologias e Ferramentas" />
   </a>
 </p>
 
