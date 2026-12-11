@@ -71,7 +71,7 @@ Sou estudante de Desenvolvimento de Software e desenvolvedora Full-Stack em form
   <img
     height="250"
     alt="Distribuição das linguagens mais utilizadas"
-    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AliceSilva2012&theme=radical"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AliceSilva2012"
   />
 </p>
 <p align="center">
