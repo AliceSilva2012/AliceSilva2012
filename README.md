@@ -3,13 +3,13 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F7DF1E&center=true&vCenter=true&width=435&lines=Bem-vindo(a)+ao+meu+perfil!" alt="Typing SVG" />
 </p>
 <p align="center">
+  <img src="https://img.shields.io/badge/FOCO-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=141321" alt="JavaScript" />
   <a href="https://alicesilva2012.github.io/portfolio/">
     <img src="https://img.shields.io/badge/🌐_ACESSAR_PORTFÓLIO-F7DF1E?style=for-the-badge&logoColor=black" alt="Portfólio" />
   </a>
   <a href="https://github.com/AliceSilva2012/portfolio">
     <img src="https://img.shields.io/badge/📂_REPOSITÓRIO_DO_PORTFÓLIO-141321?style=for-the-badge&logo=github&logoColor=white" alt="Repositório Portfólio" />
   </a>
-  <img src="https://img.shields.io/badge/FOCO-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=141321" alt="JavaScript" />
   <img src="https://img.shields.io/badge/BACK-END-Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/FRAMEWORK-Express-141321?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
   <img src="https://img.shields.io/badge/APRENDENDO-Full_Stack-7B42BC?style=for-the-badge" alt="Full-Stack" />
