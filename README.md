@@ -10,7 +10,7 @@
     <img src="https://img.shields.io/badge/📂_REPOSITÓRIO_DO_PORTFÓLIO-141321?style=for-the-badge&logo=github&logoColor=white" alt="Repositório Portfólio" />
   </a>
   <br>
-  <img src="https://img.shields.io/badge/FOCO-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=141321" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/LINGUAGEM-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=141321" alt="JavaScript" />
 </p>
 
 <h2 align="center">🇧🇷 Sobre mim & Meu foco</h2>
