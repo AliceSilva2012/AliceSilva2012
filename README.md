@@ -11,8 +11,6 @@
   </a>
   <br>
   <img src="https://img.shields.io/badge/FOCO-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=141321" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/FRAMEWORK-Express-141321?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
-  <img src="https://img.shields.io/badge/APRENDENDO-Full_Stack-7B42BC?style=for-the-badge" alt="Full-Stack" />
 </p>
 
 <h2 align="center">🇧🇷 Sobre mim & Meu foco</h2>
