@@ -70,6 +70,7 @@ Sou estudante de Desenvolvimento de Software e desenvolvedora Full-Stack em form
 <h2 align="center">📈 Estatísticas & Sequência</h2>
 
 <p align="center">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=AliceSilva2012&layout=pie&theme=radical&title_color=F7DF1E" height="250" alt="Gráfico de setores das linguagens mais usadas" />
   <img src="https://streak-stats.demolab.com?user=AliceSilva2012&theme=radical&ring=F7DF1E&fire=F7DF1E&currStreakLabel=F7DF1E" height="165" alt="GitHub Streak" />
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=AliceSilva2012&layout=compact&theme=radical&title_color=F7DF1E" height="165" alt="Linguagens mais usadas" />
 </p>
