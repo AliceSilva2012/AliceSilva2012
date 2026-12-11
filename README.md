@@ -69,15 +69,9 @@ Sou estudante de Desenvolvimento de Software e desenvolvedora Full-Stack em form
 
 <p align="center">
   <img
-    height="165"
-    alt="Estatísticas do GitHub"
-    src="https://github-readme-stats.vercel.app/api?username=AliceSilva2012&show_icons=true&theme=radical&title_color=F7DF1E&icon_color=F7DF1E"
-  />
-
-  <img
-    height="165"
-    alt="Tecnologias mais utilizadas"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=AliceSilva2012&layout=compact&theme=radical&title_color=F7DF1E"
+    height="250"
+    alt="Gráfico de setores das linguagens mais utilizadas"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=AliceSilva2012&layout=donut&theme=radical&title_color=F7DF1E"
   />
 </p>
 <p align="center">
