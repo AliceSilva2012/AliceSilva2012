@@ -3,7 +3,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F7DF1E&center=true&vCenter=true&width=435&lines=Bem-vindo(a)+ao+meu+perfil!" alt="Typing SVG" />
 </p>
 <p align="center">
-  <a href="https://alicesilva2012.github.io/portfolio/">
+  <a href="https://portfolio-7xn07asuw-alice-aa95.vercel.app/">
     <img src="https://img.shields.io/badge/🌐_ACESSAR_PORTFÓLIO-F7DF1E?style=for-the-badge&logoColor=black" alt="Portfólio" />
   </a>
   <a href="https://github.com/AliceSilva2012/portfolio">
