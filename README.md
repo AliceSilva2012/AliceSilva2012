@@ -81,7 +81,7 @@ Sou estudante de Desenvolvimento de Software e desenvolvedora Full-Stack em form
   <a href="https://github.com/AliceSilva2012">
     <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <a href="https://alicesilva2012.github.io/portfolio/">
+  <a href="https://portfolio-7xn07asuw-alice-aa95.vercel.app/">
     <img src="https://img.shields.io/badge/Portf%C3%B3lio-F7DF1E?style=for-the-badge&logo=google-chrome&logoColor=black" alt="Portfólio" />
   </a>
 </p>
