@@ -106,8 +106,6 @@
   </a>
 </p>
 
-<p align= "center">Obrigada pela visita!</p>
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141321,50:2b213a,100:F7DF1E&height=100&section=footer" width="100%" />
 </p>
