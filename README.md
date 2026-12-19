@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&pause=1000&color=F7DF1E&center=true&vCenter=true&width=480&lines=Bem-vindo(a)+ao+meu+perfil!;Desenvolvedora+Full-Stack+em+forma%C3%A7%C3%A3o;Explorando+Node.js%2C+APIs+e+IA" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&pause=1000&color=F7DF1E&center=true&vCenter=true&width=480&lines=Bem-vindo(a)+ao+meu+perfil!" alt="Typing SVG" />
 </p>
 
 <p align="center">
