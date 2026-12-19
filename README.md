@@ -30,7 +30,7 @@
 <h3 align="center">💻 Tecnologias e Ferramentas</h2>
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,javascript,nodejs,express,git,github,githubactions,vscode,python" alt="Minhas Tecnologias e Ferramentas" />
+    <img src="https://skillicons.dev/icons?i=html,css,javascript,nodejs,express,git,github,githubactions,vscode" alt="Minhas Tecnologias e Ferramentas" />
   </a>
 </p>
 
@@ -67,6 +67,9 @@
 | 🎮 **Pokédex Web** | `Front-End & API` | Pokédex interativa consumindo dados em tempo real da PokéAPI com sprites animados. | [Demonstração](https://alicesilva2012.github.io/pokedex/) • [Repositório](https://github.com/AliceSilva2012/pokedex) |
 
 </details>
+
+### 🌱 Experimento Recente
+- **[Analisador de Texto](https://github.com/AliceSilva2012/analisador-texto)** — Meu primeiro contato prático com **Python**, conectando um script nativo a um servidor **Node.js / Express** para contar linhas, palavras, caracteres e frequência de termos.
 
 ---
 
