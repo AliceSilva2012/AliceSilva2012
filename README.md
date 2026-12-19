@@ -15,8 +15,6 @@
   </a>
 </p>
 
----
-
 <h2 align="center">🇧🇷⚡️ Sobre mim</h2>
 
 <div align="left">
