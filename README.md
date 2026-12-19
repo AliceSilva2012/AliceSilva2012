@@ -27,7 +27,7 @@
 
 ---
 
-<h3 align="center">💻 Tecnologias e Ferramentas</h2>
+<h3 align="center">💻 Tecnologias e Ferramentas</h3>
 <p align="center">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=html,css,javascript,nodejs,express,git,github,githubactions,vscode" alt="Minhas Tecnologias e Ferramentas" />
@@ -39,7 +39,7 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=react,mysql,postgresql" alt="Próximos passos" />
+    <img src="https://skillicons.dev/icons?i=react,mysql,postgresql,python" alt="Próximos passos" />
   </a>
 </p>
 
@@ -49,7 +49,7 @@
 
 | 🎮 NexSteam | 🤖 J.A.R.V.I.S. | 💻 Conversa com Terminal |
 | :---: | :---: | :---: |
-| **Catálogo Gamer Full-Stack.** Plataforma de streaming que consome diversas APIs, como **Wikipedia** e **TVMaze API**, com tradução automática e favoritos. | **Assistente Virtual com IA.** Interface interativa integrada à **Groq API**, sistema de fallback automático e comandos de voz. | **Terminal Web Full-Stack.** Evolução de uma CLI para aplicação web com **API REST**, POO e CI no GitHub Actions. |
+| **Catálogo de Streaming Full-Stack.** Plataforma de streaming que consome diversas APIs, como **Wikipedia** e **TVMaze API**, com tradução automática e favoritos. | **Assistente Virtual com IA.** Interface interativa integrada à **Groq API**, sistema de fallback automático e comandos de voz. | **Terminal Web Full-Stack.** Evolução de uma CLI para aplicação web com **API REST**, POO e CI no GitHub Actions. |
 | **🧠 Conhecimentos:**<br>• Cache em memória & API REST<br>• Tradução dinâmica de sinopses<br>• Persistência em JSON e Modal YT<br>• Deploy na Vercel | **🧠 Conhecimentos:**<br>• Integração com LLMs (Groq)<br>• Comunicação assíncrona<br>• Tratamento de erros e fallback<br>• Web Speech API (Voz) | **🧠 Conhecimentos:**<br>• Arquitetura Client-Server<br>• Programação Orientada a Objetos<br>• Rotas Express e JSON<br>• Automação com GitHub Actions |
 | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Groq](https://img.shields.io/badge/Groq_AI-F7DF1E?style=flat-square&logoColor=black) | ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![Actions](https://img.shields.io/badge/CI%2FCD-b91c1c?style=flat-square&logo=githubactions&logoColor=white) |
 | [**🚀 Demo**](https://nexsteam.vercel.app/) • [**🔗 Código**](https://github.com/AliceSilva2012/nexsteam) | [**🚀 Demo**](https://jarvis-agent-vert.vercel.app/) • [**🔗 Código**](https://github.com/AliceSilva2012/agente-ia) | [**🚀 Demo**](https://conversacomterminal.vercel.app/) • [**🔗 Código**](https://github.com/AliceSilva2012/teste_node-js) |
@@ -66,7 +66,7 @@
 | 🎵 **Spotify Web** | `Front-End & API` | Interface inspirada no Spotify que consome a iTunes Search API com prévia de áudio instantânea. | [Demonstração](https://alicesilva2012.github.io/spotify/) • [Repositório](https://github.com/AliceSilva2012/spotify) |
 | 🎮 **Pokédex Web** | `Front-End & API` | Pokédex interativa consumindo dados em tempo real da PokéAPI com sprites animados. | [Demonstração](https://alicesilva2012.github.io/pokedex/) • [Repositório](https://github.com/AliceSilva2012/pokedex) |
 
-</details>
+</details><br>
 
 ### 🌱 Experimento Recente
 - **[Analisador de Texto](https://github.com/AliceSilva2012/analisador-texto)** — Meu primeiro contato prático com **Python**, conectando um script nativo a um servidor **Node.js / Express** para contar linhas, palavras, caracteres e frequência de termos.
