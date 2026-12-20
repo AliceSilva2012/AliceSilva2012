@@ -47,7 +47,7 @@
 
 <h2 align="center">🔥 Projetos Full-Stack em Destaque</h2>
 
-| 🎮 NexSteam | 🤖 J.A.R.V.I.S. | 💻 Conversa com Terminal |
+| 🎬 NexSteam | 🤖 J.A.R.V.I.S. | 💻 Conversa com Terminal |
 | :---: | :---: | :---: |
 | **Catálogo de Streaming Full-Stack.** Plataforma de streaming que consome diversas APIs, como **Wikipedia** e **TVMaze API**, com tradução automática e favoritos. | **Assistente Virtual com IA.** Interface interativa integrada à **Groq API**, sistema de fallback automático e comandos de voz. | **Terminal Web Full-Stack.** Evolução de uma CLI para aplicação web com **API REST**, POO e CI no GitHub Actions. |
 | **🧠 Conhecimentos:**<br>• Cache em memória & API REST<br>• Tradução dinâmica de sinopses<br>• Persistência em JSON e Modal YT<br>• Deploy na Vercel | **🧠 Conhecimentos:**<br>• Integração com LLMs (Groq)<br>• Comunicação assíncrona<br>• Tratamento de erros e fallback<br>• Web Speech API (Voz) | **🧠 Conhecimentos:**<br>• Arquitetura Client-Server<br>• Programação Orientada a Objetos<br>• Rotas Express e JSON<br>• Automação com GitHub Actions |
