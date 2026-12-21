@@ -110,7 +110,7 @@
   </a>
 </p>
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&pause=1000&color=F7DF1E&center=true&vCenter=true&width=520&lines=return+'Obrigada+pela+visita!'+%7D" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&pause=1000&color=FF2400&center=true&vCenter=true&width=520&lines=return+'Obrigada+pela+visita!'+%7D" alt="Typing SVG" />
 </p>
 
 <p align="center">
