@@ -73,7 +73,7 @@
 
 ---
 
-<h2 align="center">📈 Estatísticas & Sequência</h2>
+<h2 align="center">📈🐍 Estatísticas & Sequência + Cobrinha comendo meus commits</h2>
 
  
 
