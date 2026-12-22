@@ -2,7 +2,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0505,50:b91c1c,100:FF8C00&height=180&section=header&text=%F0%9F%87%A7%F0%9F%87%B7%20Oi,%20eu%20sou%20a%20Alice!%20%F0%9F%91%8B&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Estudante%20de%20Desenvolvimento%20de%20Software&descSize=20&descAlignY=58" width="100%" />
 </p>
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&pause=1000&color=FF8C00&center=true&vCenter=true&width=520&lines=console.log('Oi+Povo+do+GitHub!')+%7B" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&pause=1000&color=FF8C00&center=true&vCenter=true&width=520&lines=console.log('Bem-vindo(a)+ao+meu+perfil!')+%7B" alt="Typing SVG" />
 </p>
 
 <p align="center">
