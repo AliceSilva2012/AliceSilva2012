@@ -39,7 +39,7 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=react,mysql,postgresql,python" alt="Próximos passos" />
+    <img src="https://skillicons.dev/icons?i=react,mysql,postgresql,python,mongodb" alt="Próximos passos" />
   </a>
 </p>
 
