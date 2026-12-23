@@ -27,10 +27,17 @@
 
 ---
 
-<h3 align="center">💻 Tecnologias e Ferramentas</h3>
+<h3 align="center">💻 Tecnologias</h3>
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,javascript,nodejs,express,git,github,githubactions,vscode" alt="Minhas Tecnologias e Ferramentas" />
+    <img src="https://skillicons.dev/icons?i=html,css,javascript,nodejs,express,<br>github,git,githubactions,vscode,postman" alt="Minhas Tecnologias" />
+  </a>
+</p>
+
+<h3 align="center">🛠 Ferramentas</h3>
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=github,git,githubactions,vscode,postman" alt="Minhas Ferramentas" />
   </a>
 </p>
 
