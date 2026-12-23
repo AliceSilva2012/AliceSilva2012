@@ -19,7 +19,7 @@
 <div align="left">
   Oi! Sou a <b>Alice</b>, tenho 14 anos e comecei minha jornada na programação em março de 2026.
 
-Estudo <b>desenvolvimento de software</b> por conta própria e, no momento, estou focada em <b>Node.js</b>, <b>Express.js</b> e <b>Postman</b>. Gosto de reviver projetos antigos e testar tecnologias novas. Um exemplo disso foi o upgrade no meu portfólio: integrei a API do GitHub para automatizar a exibição dos meus repositórios em cards e modais, evitando o trabalho manual a cada novo projeto.
+Estudo <b>desenvolvimento de software</b> por conta própria e, no momento, estou focada em <b>Node.js</b>, <b>Express.js</b> e <b>Postman</b>. Eu gosto de reviver projetos antigos e testar tecnologias novas. Um exemplo disso foi o upgrade no meu portfólio: integrei a API do GitHub para automatizar a exibição dos meus repositórios em cards e modais, evitando o trabalho manual a cada novo projeto.
 
 Sou apaixonada por tecnologia e uso meu GitHub como um hub para registrar minha evolução constante. Sigo estudando, explorando novas ferramentas e construindo projetos por aqui. É um prazer te conhecer! :)
 </div>
