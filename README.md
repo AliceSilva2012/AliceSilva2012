@@ -55,17 +55,17 @@ Sou fã de tecnologia e uso meu GitHub como um hub para registrar minha evoluç�
 
 | Projeto | Descrição | Links |
 | :--- | :--- | :--- |
-| **🎮 PixelHub** | Catálogo interativo de jogos em estilo cartucho com Node.js, Express, RAWG API (cache em memória), skeleton loading, modais de trailer e status no `localStorage`. | [Demo](https://pixelhub-rosy.vercel.app) • [Código](https://github.com/AliceSilva2012/pixelhub) |
-| **🎬 NexSteam** | Plataforma de streaming full-stack com Node.js, Express, Wikipedia API, TVMaze API, MyMemory API, modais de trailer e favoritos em JSON. | [Demo](https://nexsteam.vercel.app) • [Código](https://github.com/AliceSilva2012/nexsteam) |
-| **🤖 J.A.R.V.I.S.** | Assistente virtual em Node.js/Express com Web Speech API e interface futurista. | [Demo](https://github.com/AliceSilva2012/agente-ia) • [Código](https://github.com/AliceSilva2012/agente-ia) |
-| **💻 Conversa com Terminal** | Aplicação web full-stack que leva a lógica de um terminal interativo CLI para o navegador com Node.js e Express. | [Código](https://github.com/AliceSilva2012/teste_node-js) |
-| **🌦️ Previsão do Tempo** | App de previsão do tempo com back-end em Node.js e Express protegendo as chaves de API via `.env`. | [Demo](https://previsao-tempo-project.vercel.app) • [Código](https://github.com/AliceSilva2012/previsao_tempo) |
+| **🎮 PixelHub** | Catálogo interativo de jogos em estilo cartucho com Node.js, Express, RAWG API (cache em memória), skeleton loading, modais de trailer e status no `localStorage`. | [Demo](https://pixelhub-rosy.vercel.app) • [Repositório](https://github.com/AliceSilva2012/pixelhub) |
+| **🎬 NexSteam** | Plataforma de streaming full-stack com Node.js, Express, Wikipedia API, TVMaze API, MyMemory API, modais de trailer e favoritos em JSON. | [Demo](https://nexsteam.vercel.app) • [Repositório](https://github.com/AliceSilva2012/nexsteam) |
+| **🤖 J.A.R.V.I.S.** | Assistente virtual em Node.js/Express com Web Speech API e interface futurista. | [Demo](https://github.com/AliceSilva2012/agente-ia) • [Repositório](https://github.com/AliceSilva2012/agente-ia) |
+| **💻 Conversa com Terminal** | Aplicação web full-stack que leva a lógica de um terminal interativo CLI para o navegador com Node.js e Express. | [Repositório](https://github.com/AliceSilva2012/teste_node-js) |
+| **🌦️ Previsão do Tempo** | App de previsão do tempo com back-end em Node.js e Express protegendo as chaves de API via `.env`. | [Demo](https://previsao-tempo-project.vercel.app) • [Repositório](https://github.com/AliceSilva2012/previsao_tempo) |
 
 
 <br>
 
 <details>
-  <summary><b>📂 Ver outros projetos Front-End & APIs (CLIQUE PARA EXPANDIR)</b></summary>
+  <summary><b>📂 Ver outros projetos (CLIQUE PARA EXPANDIR)</b></summary>
   <br>
 
 | Projeto | Categoria | Descrição | Links |
