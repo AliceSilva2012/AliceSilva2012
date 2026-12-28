@@ -53,12 +53,14 @@ Sou fã de tecnologia e uso meu GitHub como um hub para registrar minha evoluç�
 
 <h2 align="center">🔥 Projetos Full-Stack em Destaque</h2>
 
-| 🎬 NexSteam | 🤖 J.A.R.V.I.S. | 💻 Conversa com Terminal |
-| :---: | :---: | :---: |
-| **Catálogo de Streaming Full-Stack.** Plataforma de streaming que consome diversas APIs, como **Wikipedia** e **TVMaze API**, com tradução automática e favoritos. | **Assistente Virtual com IA.** Interface interativa integrada à **Groq API**, sistema de fallback automático e comandos de voz. | **Terminal Web Full-Stack.** Evolução de uma CLI para aplicação web com **API REST**, POO e CI no GitHub Actions. |
-| **🧠 Conhecimentos:**<br>• Cache em memória & API REST<br>• Tradução dinâmica de sinopses<br>• Persistência em JSON e Modal YT<br>• Deploy na Vercel | **🧠 Conhecimentos:**<br>• Integração com LLMs (Groq)<br>• Comunicação assíncrona<br>• Tratamento de erros e fallback<br>• Web Speech API (Voz) | **🧠 Conhecimentos:**<br>• Arquitetura Client-Server<br>• Programação Orientada a Objetos<br>• Rotas Express e JSON<br>• Automação com GitHub Actions |
-| ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Groq](https://img.shields.io/badge/Groq_AI-F7DF1E?style=flat-square&logoColor=black) | ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![Actions](https://img.shields.io/badge/CI%2FCD-b91c1c?style=flat-square&logo=githubactions&logoColor=white) |
-| [**🚀 Demo**](https://nexsteam.vercel.app/) • [**🔗 Código**](https://github.com/AliceSilva2012/nexsteam) | [**🚀 Demo**](https://jarvis-agent-vert.vercel.app/) • [**🔗 Código**](https://github.com/AliceSilva2012/agente-ia) | [**🚀 Demo**](https://conversacomterminal.vercel.app/) • [**🔗 Código**](https://github.com/AliceSilva2012/teste_node-js) |
+| Projeto | Descrição | Links |
+| :--- | :--- | :--- |
+| **🎮 PixelHub** | Catálogo interativo de jogos em estilo cartucho com Node.js, Express, RAWG API (cache em memória), skeleton loading, modais de trailer e status no `localStorage`. | [Demo](https://pixelhub-rosy.vercel.app) • [Código](https://github.com/AliceSilva2012/pixelhub) |
+| **🎬 NexSteam** | Plataforma de streaming full-stack com Node.js, Express, Wikipedia API, TVMaze API, MyMemory API, modais de trailer e favoritos em JSON. | [Demo](https://nexsteam.vercel.app) • [Código](https://github.com/AliceSilva2012/nexsteam) |
+| **🤖 J.A.R.V.I.S.** | Assistente virtual em Node.js/Express com Web Speech API e interface futurista. | [Demo](https://github.com/AliceSilva2012/agente-ia) • [Código](https://github.com/AliceSilva2012/agente-ia) |
+| **💻 Conversa com Terminal** | Aplicação web full-stack que leva a lógica de um terminal interativo CLI para o navegador com Node.js e Express. | [Código](https://github.com/AliceSilva2012/teste_node-js) |
+| **🌦️ Previsão do Tempo** | App de previsão do tempo com back-end em Node.js e Express protegendo as chaves de API via `.env`. | [Demo](https://previsao-tempo-project.vercel.app) • [Código](https://github.com/AliceSilva2012/previsao_tempo) |
+
 
 <br>
 
@@ -68,14 +70,11 @@ Sou fã de tecnologia e uso meu GitHub como um hub para registrar minha evoluç�
 
 | Projeto | Categoria | Descrição | Links |
 | :--- | :--- | :--- | :--- |
-| ☁️ **Previsão do Tempo** | `Full-Stack & IA` | Consulta de clima em tempo real com back-end em Node.js/Express (OpenWeatherMap API) e sugestões de vestuário com Groq AI. | [Demonstração](previsao-tempo-project.vercel.app) • [Repositório](https://github.com/AliceSilva2012/previsao_tempo) |
+| **📝 Analisador de Texto** | `Full-Stack & Python` | Ferramenta web que integra **Node.js/Express** com **Python** para contar linhas, palavras, caracteres e frequência de palavras em um texto. | [Repositório](https://github.com/AliceSilva2012/analisador-texto) |
 | 🎵 **Spotify Web** | `Front-End & API` | Interface inspirada no Spotify que consome a iTunes Search API com prévia de áudio instantânea. | [Demonstração](https://alicesilva2012.github.io/spotify/) • [Repositório](https://github.com/AliceSilva2012/spotify) |
 | 🎮 **Pokédex Web** | `Front-End & API` | Pokédex interativa consumindo dados em tempo real da PokéAPI com sprites animados. | [Demonstração](https://alicesilva2012.github.io/pokedex/) • [Repositório](https://github.com/AliceSilva2012/pokedex) |
 
 </details><br>
-
-### 🌱 Experimento Recente
-- **[Analisador de Texto](https://github.com/AliceSilva2012/analisador-texto)** — Meu primeiro contato prático com **Python**, conectando um script nativo a um servidor **Node.js / Express** para contar linhas, palavras, caracteres e frequência de termos.
 
 ---
 
