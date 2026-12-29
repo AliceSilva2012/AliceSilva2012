@@ -73,6 +73,7 @@ Sou fã de tecnologia e uso meu GitHub como um hub para registrar minha evoluç�
 | :--- | :--- | :--- | :--- |
 | **📝 Analisador de Texto** | `Full-Stack & Python` | Ferramenta web que integra **Node.js/Express** com **Python** para contar linhas, palavras, caracteres e frequência de palavras em um texto. | [Repositório](https://github.com/AliceSilva2012/analisador-texto) |
 | 🎵 **Spotify Web** | `Front-End & API` | Interface inspirada no Spotify que consome a iTunes Search API com prévia de áudio instantânea. | [Demonstração](https://alicesilva2012.github.io/spotify/) • [Repositório](https://github.com/AliceSilva2012/spotify) |
+| **🔗 Encurtador de Links** | `Back-End & API` | API REST em Node.js/Express para encurtar URLs com códigos aleatórios, alias personalizados, contagem de cliques e persistência em JSON. | [Repositório](https://github.com/AliceSilva2012/encurtador-links) |
 
 </details><br>
 
