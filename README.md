@@ -60,6 +60,7 @@ Sou fã de tecnologia e uso meu GitHub como um hub para registrar minha evoluç�
 | **🤖 J.A.R.V.I.S.** | Assistente virtual em Node.js/Express com Web Speech API e interface futurista. | [Demo](https://github.com/AliceSilva2012/agente-ia) • [Repositório](https://github.com/AliceSilva2012/agente-ia) |
 | **💻 Conversa com Terminal** | Aplicação web full-stack que leva a lógica de um terminal interativo CLI para o navegador com Node.js e Express. | [Repositório](https://github.com/AliceSilva2012/teste_node-js) |
 | **🌦️ Previsão do Tempo** | App de previsão do tempo com back-end em Node.js e Express protegendo as chaves de API via `.env`. | [Demo](https://previsao-tempo-project.vercel.app) • [Repositório](https://github.com/AliceSilva2012/previsao_tempo) |
+| **⚡ Pokédex Web** | Pokédex interativa em Node.js e Express com proxy e cache em memória da PokéAPI, gritos (`latest`/`legacy`), modal com status base e **Meu Time** no `localStorage`. | [Demo](https://pokedex-one-coral-58.vercel.app) • [Repositório](https://github.com/AliceSilva2012/pokedex) |
 
 
 <br>
@@ -72,7 +73,6 @@ Sou fã de tecnologia e uso meu GitHub como um hub para registrar minha evoluç�
 | :--- | :--- | :--- | :--- |
 | **📝 Analisador de Texto** | `Full-Stack & Python` | Ferramenta web que integra **Node.js/Express** com **Python** para contar linhas, palavras, caracteres e frequência de palavras em um texto. | [Repositório](https://github.com/AliceSilva2012/analisador-texto) |
 | 🎵 **Spotify Web** | `Front-End & API` | Interface inspirada no Spotify que consome a iTunes Search API com prévia de áudio instantânea. | [Demonstração](https://alicesilva2012.github.io/spotify/) • [Repositório](https://github.com/AliceSilva2012/spotify) |
-| 🎮 **Pokédex Web** | `Front-End & API` | Pokédex interativa consumindo dados em tempo real da PokéAPI com sprites animados. | [Demonstração](https://alicesilva2012.github.io/pokedex/) • [Repositório](https://github.com/AliceSilva2012/pokedex) |
 
 </details><br>
 
